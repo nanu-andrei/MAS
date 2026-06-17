@@ -1,0 +1,4 @@
+pygame-ce
+numpy==1.26.4
+networkx==3.2.1
+mesa==2.1.5
